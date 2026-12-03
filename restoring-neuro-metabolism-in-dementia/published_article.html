@@ -1,1 +1,47 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Restoring Neuro-Metabolism in Dementia | Helen Mulder OT</title><meta name="description" content="An article in development."><link rel="canonical" href="https://helenmulder.com/restoring-neuro-metabolism-in-dementia/published_article.html"><link rel="stylesheet" href="/assets/site.css"></head><body><header class="site-header"><div class="title-row"><h1>Helen Mulder OT</h1><a href="/">Back to Home</a></div><p>Neuro-Metabolic Rehabilitation for Cognitive Decline</p></header><main><h1>Restoring Neuro-Metabolism in Dementia</h1></main><section class="subscribe-strip" aria-label="Subscribe"><div class="subscribe-title">Get new articles by email</div><div class="subscribe-row"><input id="hm-sub-email" type="email" placeholder="your@email.com" aria-label="Email address"><button onclick="hmSubscribe()">Subscribe</button></div><p id="hm-sub-status" class="small" aria-live="polite"></p><p class="small">New articles delivered to your inbox. Unsubscribe anytime.</p></section><script>async function hmSubscribe(){const i=document.getElementById('hm-sub-email'),s=document.getElementById('hm-sub-status'),e=i.value.trim();if(!/^\S+@\S+\.\S+$/.test(e)){s.textContent='Please enter a valid email.';return}const p=JSON.stringify({action:'subscribe',email:e,source:location.pathname,ts:new Date().toISOString()});let u='';try{u=(await (await fetch('/subscribe-config.json',{cache:'no-store'})).json()).endpoint||''}catch(_){}if(u){try{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:p});if(!r.ok)throw Error();s.textContent='Thanks — you are subscribed.';i.value='';return}catch(_){try{await fetch(u,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:p});s.textContent='Thanks — you are subscribed.';i.value='';return}catch(_){}}}location.href='mailto:helenjmulder@gmail.com?subject='+encodeURIComponent('Subscribe - HelenMulder.com')+'&body='+encodeURIComponent('Please add me to new article alerts.\nMy email: '+e)}</script><footer class="site-footer"><div><strong>Helen Mulder OT</strong></div><div class="small">Helen Mulder is an Occupational Therapist applying Neuro-Metabolic Rehabilitation to address cognitive decline.</div><div class="small">Contact: <a href="mailto:helenjmulder@gmail.com">helenjmulder@gmail.com</a></div><div class="small"><a href="/">Home</a> &#183; <a href="/recipes/index.html">Recipe Library</a> &#183; <a href="/immune-drain/published_article.html">Immune Drain</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restoring Neuro-Metabolism in Dementia | Helen Mulder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#182230;--navy:#1E3A6E;--sky:#2471A3;--muted:#66707C;--bg:#FFFFFF;--rule:#E3E8EE;--gold:#D9930D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",Helvetica,Arial,sans-serif;font-size:18px;line-height:1.65}
+.wrap{max-width:680px;margin:0 auto;padding:52px 24px 72px}
+.site-head{margin-bottom:40px}
+.site-head a{font-size:21px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;color:var(--navy);text-decoration:none}
+.site-head .tag{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+h1{font-weight:800;font-size:31px;line-height:1.18;letter-spacing:-.01em;color:var(--navy);margin:0 0 10px}
+h2{font-weight:800;font-size:20px;color:var(--ink);margin:36px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
+.meta{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:28px}
+p{margin:0 0 16px}
+a{color:var(--sky)}
+ul,ol{margin:0 0 16px;padding-left:24px}
+li{margin-bottom:8px}
+sup a{text-decoration:none}
+sup a:hover{text-decoration:underline}
+.references{margin-top:44px;border-top:1px solid var(--rule);padding-top:20px;font-size:15.5px}
+.references h2{font-size:19px;margin-top:0}
+.references li{margin-bottom:6px}
+.backref{text-decoration:none;margin-left:6px}
+.series-nav{margin-top:40px;border-top:1px solid var(--rule);padding-top:18px;font-size:15.5px;color:var(--muted)}
+.series-nav a{margin-right:14px}
+.foot{margin-top:48px;border-top:1px solid var(--rule);padding-top:18px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.foot a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-head"><a href="/">Helen Mulder</a><span class="tag">OTR/L, Cert. DN · Grand Rapids, Michigan</span></header>
+<main>
+<h1>Restoring Neuro-Metabolism in Dementia</h1>
+<p class="meta">By Helen Mulder</p>
+</main>
+<footer class="foot"><a href="/">helenmulder.com</a> · Made by @helen_backagain</footer>
+</div>
+</body>
+</html>

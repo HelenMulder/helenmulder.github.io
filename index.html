@@ -3,199 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Helen Mulder — Occupational Therapist, Grand Rapids MI</title>
-<meta name="description" content="Helen Mulder, occupational therapist in Grand Rapids, Michigan. Writing, dry needling, and care for older adults.">
+<title>Helen Mulder — Occupational Therapist in Grand Rapids, Michigan</title>
+<meta name="description" content="Occupational therapist and dry needler in Grand Rapids, Michigan. Writing on dementia care and the healing cycle, and mobile dry needling in the home.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #FFFFFF;
-    --ink: #1C1622;
-    --muted: #6E6777;
-    --plum: #2C1B4E;
-    --accent: #6F06C1;
-    --rule: #E2E2E2;
+    --ink:#182230; --navy:#1E3A6E; --sky:#2471A3; --mut:#66707C; --hair:#E3E8EE; --gold:#D9930D;
   }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  main {
-    max-width: 620px;
-    margin: 0 auto;
-    padding: 72px 24px 56px;
-  }
-  h1 {
-    font-family: "Fraunces", Georgia, serif;
-    font-weight: 600;
-    font-size: 44px;
-    line-height: 1.1;
-    letter-spacing: -0.01em;
-    color: var(--plum);
-  }
-  .role {
-    margin-top: 10px;
-    font-size: 19px;
-    color: var(--ink);
-  }
-  .place {
-    color: var(--muted);
-    font-size: 17px;
-  }
-  header { display: flex; justify-content: space-between; gap: 28px; align-items: flex-start; }
-  .portrait { width: 128px; height: auto; border-radius: 3px; flex: none; }
-  hr {
-    border: none;
-    border-top: 1px solid var(--rule);
-    margin: 36px 0;
-  }
-  p.about {
-    font-size: 18px;
-    max-width: 34em;
-  }
-  .placeholder {
-    color: var(--muted);
-    font-style: italic;
-  }
-  h2 {
-    font-family: "Fraunces", Georgia, serif;
-    font-weight: 500;
-    font-size: 21px;
-    color: var(--plum);
-    margin-bottom: 14px;
-  }
-  .series-name {
-    font-family: "Fraunces", Georgia, serif;
-    font-weight: 600;
-    font-size: 20px;
-    color: var(--plum);
-    margin: 28px 0 10px;
-  }
-  .series-name .sigil {
-    width: 13px;
-    height: 13px;
-    margin-right: 9px;
-    vertical-align: -1px;
-  }
-  .series-name:first-of-type { margin-top: 2px; }
-  ul.links {
-    list-style: none;
-  }
-  ul.links li {
-    padding: 9px 0;
-    border-bottom: 1px solid var(--rule);
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-  }
-  ul.links li:first-child { border-top: 1px solid var(--rule); }
-  ul.links a {
-    color: var(--ink);
-    text-decoration: none;
-    font-weight: 600;
-  }
-  ul.links a:hover { color: var(--accent); text-decoration: underline; }
-  ul.links .note {
-    color: var(--muted);
-    font-size: 15px;
-    text-align: right;
-  }
-  ul.links .note a { color: var(--muted); font-weight: 400; text-decoration: underline; }
-  ul.links .note a:hover { color: var(--accent); }
-  .sched { color: var(--muted); font-size: 16px; margin-top: 12px; }
-  .sched a { color: var(--muted); }
-  .sched a:hover { color: var(--accent); }
-  footer {
-    margin-top: 44px;
-    color: var(--muted);
-    font-size: 15px;
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  footer a { color: var(--muted); }
-  @media (max-width: 520px) {
-    main { padding-top: 48px; }
-    h1 { font-size: 36px; }
-    ul.links li { flex-direction: column; gap: 0; }
-    ul.links .note { text-align: left; }
-    .portrait { width: 104px; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#fff; color:var(--ink); font-family:'Archivo',Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+  .band { position:relative; overflow:hidden; border-bottom:1px solid var(--hair); }
+  .band svg.field { position:absolute; inset:0; width:100%; height:100%; -webkit-mask-image:linear-gradient(100deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,.5) 42%, rgba(0,0,0,1) 72%); mask-image:linear-gradient(100deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,.5) 42%, rgba(0,0,0,1) 72%); }
+  .band-inner { position:relative; max-width:1060px; margin:0 auto; padding:52px 24px 42px; }
+  h1 { font-weight:900; font-size:56px; line-height:.99; letter-spacing:-.015em; text-transform:uppercase; color:var(--navy); }
+  .sub { font-family:'IBM Plex Mono',monospace; font-size:13px; letter-spacing:.22em; text-transform:uppercase; color:var(--navy); margin-top:18px; }
+  .layout { max-width:1060px; margin:0 auto; padding:30px 24px 8px; display:flex; flex-direction:column; }
+  .col-main, .col-side { display:contents; }
+  .about { order:1; font-size:18.5px; font-weight:500; line-height:1.58; max-width:640px; }
+  .about a { color:var(--sky); }
+  figure { order:2; margin-top:26px; }
+  figure img { width:100%; max-width:340px; display:block; border:1px solid var(--hair); }
+  figcaption { font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mut); margin-top:8px; }
+  section.writing { order:3; }
+  section.dn { order:4; }
+  section.findme { order:5; }
+  section { margin-top:38px; }
+  h2 { font-weight:900; font-size:25px; text-transform:uppercase; letter-spacing:.01em; color:var(--ink); padding-bottom:8px; border-bottom:2px solid var(--gold); }
+  .series-name { font-weight:800; font-size:20.5px; letter-spacing:-.01em; color:var(--navy); margin:24px 0 4px; line-height:1.25; }
+  ul.rows { list-style:none; }
+  ul.rows li { display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:9px 0; border-bottom:1px solid var(--hair); }
+  ul.rows li:last-child { border-bottom:none; }
+  ul.rows a { color:var(--ink); font-weight:700; font-size:17px; text-decoration:none; line-height:1.3; }
+  ul.rows a:hover { color:var(--sky); text-decoration:underline; }
+  ul.rows .note { font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.04em; text-transform:uppercase; color:var(--mut); text-align:right; flex:none; }
+  .prose { font-size:17.5px; font-weight:500; line-height:1.6; margin-top:12px; max-width:640px; }
+  footer { max-width:1060px; margin:0 auto; padding:28px 24px 36px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 14px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--mut); }
+  footer span { white-space:nowrap; }
+  @media (min-width:940px) {
+    h1 { font-size:88px; }
+    .band-inner { padding:64px 24px 50px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; column-gap:56px; }
+    .col-main, .col-side { display:block; }
+    .col-side figure { margin-top:6px; }
+    .col-side section.findme { margin-top:34px; }
+    section.writing { margin-top:6px; }
   }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <div>
+  <div class="band">
+    <svg class="field" id="field" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="band-inner">
       <h1>Helen Mulder</h1>
-      <p class="role">Occupational therapist, OTR/L, Cert. DN</p>
-      <p class="place">Grand Rapids, Michigan</p>
+      <p class="sub">OTR/L, Cert. DN</p>
     </div>
-    <img class="portrait" src="/assets/helen-headshot.jpg" alt="Helen Mulder">
-  </header>
+  </div>
 
-  <hr>
+  <div class="layout">
+    <div class="col-main">
+      <p class="about">Occupational therapist and dry needler in Grand Rapids, Michigan. I specialize in using the most innovative approaches to reverse chronic disease. E-mail inquiries: <a href="mailto:helenjmulder@gmail.com">helenjmulder@gmail.com</a></p>
 
-  <p class="about">Occupational therapist and dry needler in Grand Rapids, Michigan. I specialize in using the most innovative approaches to reverse chronic disease. E-mail inquiries: <a href="mailto:helenjmulder@gmail.com">helenjmulder@gmail.com</a></p>
+      <section class="writing">
+        <h2>Writing</h2>
+        <p class="series-name">Immune Drain for Dementia</p>
+        <ul class="rows">
+          <li><a href="https://helenmulder.com/immune-drain/published_article.html">Immune Drain</a><span class="note">Series overview</span></li>
+          <li><a href="https://helenmulder.com/healthy-gut-healthy-brain/published_article.html">Constipation Prevention for Dementia</a><span class="note">Care guide</span></li>
+          <li><a href="https://helenmulder.com/gum_disease_alzheimers_link/published_article.html">Oral Health for Dementia</a><span class="note">Care guide</span></li>
+          <li><a href="https://helenmulder.com/uti-prevention-for-dementia/published_article.html">UTI Prevention for Dementia</a><span class="note">Care guide</span></li>
+        </ul>
+        <p class="series-name">The Healing Cycle for Osteoarthritis</p>
+        <ul class="rows">
+          <li><a href="https://vitalityptgr.com/a-cycle-of-demolition-and-repair/">The Healing Cycle, Part One</a><span class="note">Eight-part series · Vitality blog</span></li>
+          <li><a href="https://vitalityptgr.com/blog/">Vitality blog</a><span class="note">New parts as they publish</span></li>
+        </ul>
+      </section>
 
-  <hr>
+      <section class="dn">
+        <h2>Dry needling</h2>
+        <p class="prose">Dry needling for pain and stiffness, including trigger points, headaches, TMJ, and musculoskeletal pain. A mobile service: home visits across the greater Grand Rapids area, adapted for those with neurological conditions, including dementia, stroke, and Parkinson&rsquo;s disease.</p>
+        <ul class="rows" style="margin-top:6px">
+          <li><a href="https://helenmulder.com/dry-needling/">Frequently asked questions</a><span class="note">What to expect</span></li>
+          <li><a href="tel:+16166449155">Scheduling — Vitality at Home</a><span class="note">(616) 644-9155</span></li>
+        </ul>
+      </section>
+    </div>
 
+    <div class="col-side">
+      <figure>
+        <img src="/assets/helen-headshot.jpg" alt="Helen Mulder">
+        <figcaption>Helen Mulder, OTR/L, Cert. DN</figcaption>
+      </figure>
 
+      <section class="findme">
+        <h2>Find me</h2>
+        <ul class="rows">
+          <li><a href="https://www.instagram.com/helen.mulder.therapy/">Instagram</a><span class="note">@helen.mulder.therapy</span></li>
+          <li><a href="https://www.linkedin.com/in/helenmulder/">LinkedIn</a><span class="note">Helen Mulder</span></li>
+          <li><a href="https://vitalityptgr.com/staff/helen/">Vitality at Home</a><span class="note">Staff page</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
 
+  <footer><span>Grand Rapids, Michigan</span><span>Made by @helen_backagain</span></footer>
 
-
-  <section>
-    <h2>Writing</h2>
-    <p class="series-name"><svg class="sigil" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" fill="#6F06C1"/></svg>Immune Drain for Dementia</p>
-    <ul class="links">
-      <li><a href="https://helenmulder.com/immune-drain/published_article.html">Immune Drain</a><span class="note">series overview</span></li>
-      <li><a href="https://helenmulder.com/healthy-gut-healthy-brain/published_article.html">Constipation Prevention for Dementia</a><span class="note">care guide</span></li>
-      <li><a href="https://helenmulder.com/gum_disease_alzheimers_link/published_article.html">Oral Health for Dementia</a><span class="note">care guide</span></li>
-      <li><a href="https://helenmulder.com/uti-prevention-for-dementia/published_article.html">UTI Prevention for Dementia</a><span class="note">care guide</span></li>
-    </ul>
-    <p class="series-name"><svg class="sigil" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" fill="#6F06C1"/></svg>The Healing Cycle for Osteoarthritis</p>
-    <ul class="links">
-      <li><a href="https://vitalityptgr.com/a-cycle-of-demolition-and-repair/">The Healing Cycle, Part One</a><span class="note">an eight-part series on the Vitality blog</span></li>
-      <li><a href="https://vitalityptgr.com/blog/">Vitality blog</a><span class="note">new parts as they publish</span></li>
-    </ul>
-  </section>
-
-  <hr>
-
-  <section>
-    <h2>Dry needling</h2>
-    <p class="about">Dry needling for pain and stiffness, including trigger points, headaches, TMJ, and musculoskeletal pain. A mobile service: home visits across the greater Grand Rapids area, adapted for those with neurological conditions, including dementia, stroke, and Parkinson's disease.</p>
-    <ul class="links">
-      <li><a href="https://helenmulder.com/dry-needling/">Dry needling: frequently asked questions</a><span class="note">$50 add-on for current OT clients · $150 standalone visit</span></li>
-    </ul>
-    <p class="sched">Scheduling is through Vitality at Home: <a href="tel:+16166449155">(616) 644-9155</a>.</p>
-  </section>
-
-  <hr>
-
-  <section>
-    <h2>Find me</h2>
-    <ul class="links">
-      <li><a href="https://www.instagram.com/helen.mulder.therapy/">Instagram</a><span class="note">@helen.mulder.therapy</span></li>
-      <li><a href="https://www.linkedin.com/in/helenmulder/">LinkedIn</a><span class="note">Helen Mulder</span></li>
-      <li><a href="https://vitalityptgr.com/staff/helen/">Vitality at Home</a><span class="note">my staff page at the practice</span></li>
-    </ul>
-  </section>
-
-  <hr>
-
-  <footer>
-    <span>Grand Rapids, Michigan</span>
-    <span>Made by @helen_backagain</span>
-  </footer>
-</main>
+<script>
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const rnd = mulberry32(112233);
+const svg = document.getElementById('field');
+const W = 1600, H = 520, G = 26;
+svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+const palette = [['#1E3A6E',.28],['#3E92CC',.30],['#EE9BBE',.18],['#E9A820',.14],['#D92632',.10]];
+function pickColor(){ let r=rnd(), acc=0; for(const [c,w] of palette){ acc+=w; if(r<=acc) return c; } return '#1E3A6E'; }
+const NS = 'http://www.w3.org/2000/svg';
+for(let i=0;i<64;i++){
+  let x = Math.floor(rnd()*(W/G))*G, y = Math.floor(rnd()*(H/G))*G;
+  let dir = Math.floor(rnd()*4); const dirs=[[1,0],[0,1],[-1,0],[0,-1]];
+  const pts=[[x,y]]; const steps = 4 + Math.floor(rnd()*14);
+  for(let s=0;s<steps;s++){
+    if(rnd()<.3) dir = (dir + (rnd()<.5?1:3))%4;
+    x += dirs[dir][0]*G; y += dirs[dir][1]*G;
+    if(x<0||y<0||x>W||y>H) break;
+    pts.push([x,y]);
+  }
+  if(pts.length<3) continue;
+  const col = pickColor();
+  const pl = document.createElementNS(NS,'polyline');
+  pl.setAttribute('points', pts.map(p=>p.join(',')).join(' '));
+  pl.setAttribute('fill','none'); pl.setAttribute('stroke',col);
+  pl.setAttribute('stroke-width',1.3); pl.setAttribute('opacity',.32+rnd()*.30);
+  pl.setAttribute('stroke-linejoin','round');
+  svg.appendChild(pl);
+  const end = pts[pts.length-1];
+  const c = document.createElementNS(NS,'circle');
+  c.setAttribute('cx',end[0]); c.setAttribute('cy',end[1]); c.setAttribute('r',2.1);
+  c.setAttribute('fill',col); c.setAttribute('opacity',.8);
+  svg.appendChild(c);
+}
+</script>
 </body>
 </html>
