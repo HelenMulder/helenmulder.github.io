@@ -48,6 +48,8 @@
     color: var(--muted);
     font-size: 17px;
   }
+  header { display: flex; justify-content: space-between; gap: 28px; align-items: flex-start; }
+  .portrait { width: 128px; height: auto; border-radius: 3px; flex: none; }
   hr {
     border: none;
     border-top: 1px solid var(--rule);
@@ -101,6 +103,9 @@
   }
   ul.links .note a { color: var(--muted); font-weight: 400; text-decoration: underline; }
   ul.links .note a:hover { color: var(--accent); }
+  .sched { color: var(--muted); font-size: 16px; margin-top: 12px; }
+  .sched a { color: var(--muted); }
+  .sched a:hover { color: var(--accent); }
   footer {
     margin-top: 44px;
     color: var(--muted);
@@ -116,15 +121,19 @@
     h1 { font-size: 36px; }
     ul.links li { flex-direction: column; gap: 0; }
     ul.links .note { text-align: left; }
+    .portrait { width: 104px; }
   }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <h1>Helen Mulder</h1>
-    <p class="role">Occupational therapist, OTR/L, Cert. DN</p>
-    <p class="place">Grand Rapids, Michigan</p>
+    <div>
+      <h1>Helen Mulder</h1>
+      <p class="role">Occupational therapist, OTR/L, Cert. DN</p>
+      <p class="place">Grand Rapids, Michigan</p>
+    </div>
+    <img class="portrait" src="/assets/helen-headshot.jpg" alt="Helen Mulder">
   </header>
 
   <hr>
@@ -151,6 +160,17 @@
       <li><a href="https://vitalityptgr.com/a-cycle-of-demolition-and-repair/">The Healing Cycle, Part One</a><span class="note">an eight-part series on the Vitality blog</span></li>
       <li><a href="https://vitalityptgr.com/blog/">Vitality blog</a><span class="note">new parts as they publish</span></li>
     </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Dry needling</h2>
+    <p class="about">Dry needling for pain and stiffness, including trigger points, headaches, TMJ, and musculoskeletal pain. Adapted for those with neurological conditions, including dementia, stroke, and Parkinson's disease.</p>
+    <ul class="links">
+      <li><a href="https://helenmulder.com/dry-needling/">Dry needling: questions and answers</a><span class="note">$50 add-on for current OT clients · $150 standalone visit</span></li>
+    </ul>
+    <p class="sched">Scheduling is through Vitality at Home: <a href="tel:+16166449155">(616) 644-9155</a>.</p>
   </section>
 
   <hr>
