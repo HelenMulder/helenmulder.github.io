@@ -53,7 +53,7 @@ To reduce the risk of becoming constipated in the first place, the following pre
   Adequate salt intake supports [normal fluid balance](https://pubmed.ncbi.nlm.nih.gov/39757154/). Unless you have been directed by your physician to be on a low-salt diet, do not be afraid to salt food to taste.
 
 - **Alternative fluids**
-  If cold drinks are not tolerated well, [warm broth](/recipes/constipation-prevention-dementia--homemade-digestive-broth-using-instant-pot-pressure-cooker.html) can be a way to support hydration. If thin fluids are not well tolerated, [gelatin](/recipes/constipation-prevention-dementia--homemade-digestive-jello.html) can be helpful for fluid balance.
+  If cold drinks are not tolerated well, warm broth can be a way to support hydration. If thin fluids are not well tolerated, gelatin can be helpful for fluid balance.
 
 - **Drink bone broth (or eat jello)**
   To support hydration, especially if drinking cold fluids is difficult,  [glycine, which promotes relaxation of the gut](https://pubs.acs.org/doi/10.1021/acs.jproteome.1c00435#:~:text=Especially%2C%20the%20correlations%20of%20behaviors,significantly%20involved%20in%20the%20mechanisms.). Both can be eaten daily.

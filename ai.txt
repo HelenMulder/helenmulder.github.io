@@ -14,4 +14,3 @@ Public index for Helen Mulder's writing on practical dementia care and neuro-met
 - [Homepage](https://helenmulder.com/)
 - [RSS feed](https://helenmulder.com/feed.xml)
 - [Sitemap](https://helenmulder.com/sitemap.xml)
-- [Recipe Library](https://helenmulder.com/recipes/index.html)

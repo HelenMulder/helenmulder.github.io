@@ -93,21 +93,6 @@ const unlistedPages = [
   },
 ];
 
-const recipes = [
-  {
-    title: 'Digestive Carrot Salad',
-    path: '/recipes/constipation-prevention-dementia--digestive-carrot-salad.html',
-  },
-  {
-    title: 'Homemade Digestive Broth Using Instant Pot Pressure Cooker',
-    path: '/recipes/constipation-prevention-dementia--homemade-digestive-broth-using-instant-pot-pressure-cooker.html',
-  },
-  {
-    title: 'Homemade Digestive Jello',
-    path: '/recipes/constipation-prevention-dementia--homemade-digestive-jello.html',
-  },
-];
-
 function decode(text) {
   return text.replaceAll('\u00e2\u20ac\u0153', '\u201c').replaceAll('\u00e2\u20ac\u009d', '\u201d')
     .replaceAll('\u00e2\u20ac\u2122', '\u2019').replaceAll('\u00e2\u20ac\u201d', '\u2014')
@@ -235,7 +220,7 @@ function subscription() {
 }
 
 function footer() {
-  return `<footer class="site-footer"><div><strong>Helen Mulder OT</strong></div><div class="small">Helen Mulder is an Occupational Therapist applying Neuro-Metabolic Rehabilitation to address cognitive decline.</div><div class="small">Contact: <a href="mailto:helenjmulder@gmail.com">helenjmulder@gmail.com</a></div><div class="small"><a href="/">Home</a> &#183; <a href="/recipes/index.html">Recipe Library</a> &#183; <a href="/immune-drain/published_article.html">Immune Drain</a></div></footer>`;
+  return `<footer class="site-footer"><div><strong>Helen Mulder OT</strong></div><div class="small">Helen Mulder is an Occupational Therapist applying Neuro-Metabolic Rehabilitation to address cognitive decline.</div><div class="small">Contact: <a href="mailto:helenjmulder@gmail.com">helenjmulder@gmail.com</a></div><div class="small"><a href="/">Home</a> &#183; <a href="/immune-drain/published_article.html">Immune Drain</a></div></footer>`;
 }
 
 function seriesNavigation(currentSlug) {
@@ -261,7 +246,7 @@ async function buildHome() {
   const guides = articles.filter((article) => article.slug !== 'immune-drain');
   const feature = `<article class="home-series-master"><h2><a href="/${master.slug}/published_article.html">${escapeHtml(master.title)}</a></h2><p>${escapeHtml(master.description)}</p><div class="meta">Published ${master.published} &#183; Updated ${master.updated}</div></article>`;
   const cards = guides.map((article) => `<article class="home-series-guide"><h3><a href="/${article.slug}/published_article.html">${escapeHtml(article.title)}</a></h3><p>${escapeHtml(article.description)}</p><div class="meta">Published ${article.published} &#183; Updated ${article.updated}</div></article>`).join('');
-  const body = `<header class="hero"><h1>Helen Mulder OT</h1><p class="tagline">Neuro-Metabolic Rehabilitation for Cognitive Decline</p></header><section class="home-series" aria-label="Immune Drain series"><div class="series-kicker">Series</div><div class="series-track">${feature}<div class="series-guides"><div class="series-nav-label">Care guides</div>${cards}</div></div></section><section class="series-panel library-panel"><h2 class="series-title"><a href="/recipes/index.html">Recipe Library</a></h2></section>${subscription()}${footer()}`;
+  const body = `<header class="hero"><h1>Helen Mulder OT</h1><p class="tagline">Neuro-Metabolic Rehabilitation for Cognitive Decline</p></header><section class="home-series" aria-label="Immune Drain series"><div class="series-kicker">Series</div><div class="series-track">${feature}<div class="series-guides"><div class="series-nav-label">Care guides</div>${cards}</div></div></section>${subscription()}${footer()}`;
   await writeFile(join(root, 'index.html'), shell('Helen Mulder OT', 'Neuro-Metabolic Rehabilitation for Cognitive Decline', body, '/'));
 }
 
@@ -290,8 +275,6 @@ async function buildSiteMetadata() {
   const publicPages = [
     { path: '/', updated: maximumUpdated },
     ...articles.map((article) => ({ path: articlePath(article), updated: article.updated })),
-    { path: '/recipes/index.html', updated: maximumUpdated },
-    ...recipes.map((recipe) => ({ path: recipe.path, updated: maximumUpdated })),
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${publicPages.map((page) => `  <url><loc>${escapeXml(absoluteUrl(page.path))}</loc><lastmod>${page.updated}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   const latestDate = new Date(`${maximumUpdated}T12:00:00Z`);
@@ -310,12 +293,10 @@ async function buildSiteMetadata() {
       series: 'Immune Drain',
       url: absoluteUrl(articlePath(article)),
     })),
-    recipes: recipes.map((recipe) => ({ title: recipe.title, url: absoluteUrl(recipe.path) })),
   };
   const publicLinks = articles.map((article) => `- [${article.title}](${absoluteUrl(articlePath(article))}): ${article.description}`);
-  const recipeLinks = recipes.map((recipe) => `- [${recipe.title}](${absoluteUrl(recipe.path)})`);
-  const llms = `# Helen Mulder OT\n\nPersonal writing by Helen Mulder, Occupational Therapist, on practical dementia care and neuro-metabolic rehabilitation.\n\n## Articles\n\n${publicLinks.join('\n')}\n\n## Recipes\n\n- [Recipe Library](${absoluteUrl('/recipes/index.html')})\n${recipeLinks.join('\n')}\n\n## Notes\n\nArticles represent the author's professional perspective and include linked references where relevant.\n`;
-  const ai = `# Helen Mulder OT\n\nPublic index for Helen Mulder's writing on practical dementia care and neuro-metabolic rehabilitation.\n\n## Articles\n\n${publicLinks.join('\n')}\n\n## Site resources\n\n- [Homepage](${siteUrl}/)\n- [RSS feed](${absoluteUrl('/feed.xml')})\n- [Sitemap](${absoluteUrl('/sitemap.xml')})\n- [Recipe Library](${absoluteUrl('/recipes/index.html')})\n`;
+  const llms = `# Helen Mulder OT\n\nPersonal writing by Helen Mulder, Occupational Therapist, on practical dementia care and neuro-metabolic rehabilitation.\n\n## Articles\n\n${publicLinks.join('\n')}\n\n## Notes\n\nArticles represent the author's professional perspective and include linked references where relevant.\n`;
+  const ai = `# Helen Mulder OT\n\nPublic index for Helen Mulder's writing on practical dementia care and neuro-metabolic rehabilitation.\n\n## Articles\n\n${publicLinks.join('\n')}\n\n## Site resources\n\n- [Homepage](${siteUrl}/)\n- [RSS feed](${absoluteUrl('/feed.xml')})\n- [Sitemap](${absoluteUrl('/sitemap.xml')})\n`;
   await Promise.all([
     writeFile(join(root, 'sitemap.xml'), sitemap),
     writeFile(join(root, 'feed.xml'), feed),
